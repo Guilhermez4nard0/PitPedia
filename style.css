@@ -75,6 +75,7 @@ nav.menu a:hover {
 
 .ferrari {
     border-color: #dc0000;
+    background-color: #fdeaea;
 }
 
 .ferrari h2 {
@@ -84,6 +85,7 @@ nav.menu a:hover {
 
 .aston-martin {
     border-color: #006f62;
+    background-color: #e5f3f1;
 }
 
 .aston-martin h2 {
@@ -93,6 +95,7 @@ nav.menu a:hover {
 
 .audi {
     border-color: #bb0a30;
+    background-color: #fdebed;
 }
 
 .audi h2 {
@@ -102,6 +105,7 @@ nav.menu a:hover {
 
 .alpine {
     border-color: #0090ff;
+    background-color: #e8f4ff;
 }
 
 .alpine h2 {
@@ -111,6 +115,7 @@ nav.menu a:hover {
 
 .cadillac {
     border-color: #1f2d33;
+    background-color: #edf0f1;
 }
 
 .cadillac h2 {
@@ -120,24 +125,27 @@ nav.menu a:hover {
 
 .mclaren {
     border-color: #ff8700;
+    background-color: #fff1e2;
 }
 
 .mclaren h2 {
-    color: #ff8700;
+    color: #b85d00;
     border-bottom-color: #ff8700;
 }
 
 .mercedes {
     border-color: #00a19b;
+    background-color: #e5f7f5;
 }
 
 .mercedes h2 {
-    color: #00a19b;
+    color: #007a75;
     border-bottom-color: #00a19b;
 }
 
 .red-bull {
     border-color: #1e41ff;
+    background-color: #edf0ff;
 }
 
 .red-bull h2 {
@@ -147,6 +155,7 @@ nav.menu a:hover {
 
 .haas {
     border-color: #b6babd;
+    background-color: #f1f2f2;
 }
 
 .haas h2 {
@@ -156,18 +165,32 @@ nav.menu a:hover {
 
 .racing-bulls {
     border-color: #6692ff;
+    background-color: #edf2ff;
 }
 
 .racing-bulls h2 {
-    color: #6692ff;
+    color: #3f67c7;
     border-bottom-color: #6692ff;
 }
 
 .williams {
     border-color: #00a3e0;
+    background-color: #e5f5fc;
 }
 
 .williams h2 {
-    color: #00a3e0;
+    color: #007cad;
     border-bottom-color: #00a3e0;
 }
+
+
+.piloto {
+    border: 2px solid;
+    border-radius: 8px;
+    padding: 16px;
+    background-color: white;
+}
+
+.piloto h2 {
+    margin-top: 0;
+} 
