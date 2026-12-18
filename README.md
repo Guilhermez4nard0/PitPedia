@@ -15,6 +15,8 @@ O projeto ainda está em desenvolvimento: as páginas de pilotos e calendário e
 
 Abra o arquivo `index.html` em um navegador. Não é necessário instalar dependências ou executar um processo de build.
 
+Ou abrir: https://guilhermez4nard0.github.io/PitPedia/
+
 As imagens das equipes são carregadas de sites externos e precisam de conexão com a internet.
 
 ## Arquivos principais
